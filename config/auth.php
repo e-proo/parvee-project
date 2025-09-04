@@ -67,12 +67,12 @@ return [
     'providers' => [
         'customers' => [
             'driver' => 'eloquent',
-            'model'  => Webkul\Customer\Models\Customer::class,
+            'model'  => Wasl\Customer\Models\Customer::class,
         ],
 
         'admins' => [
             'driver' => 'eloquent',
-            'model'  => Webkul\User\Models\Admin::class,
+            'model'  => Wasl\User\Models\Admin::class,
         ],
     ],
 

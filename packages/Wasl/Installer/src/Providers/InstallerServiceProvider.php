@@ -1,0 +1,55 @@
+<?php
+
+namespace Wasl\Installer\Providers;
+
+use Illuminate\Routing\Router;
+use Illuminate\Support\Facades\Event;
+use Illuminate\Support\ServiceProvider;
+use Wasl\Installer\Console\Commands\Installer as InstallerCommand;
+use Wasl\Installer\Http\Middleware\CanInstall;
+use Wasl\Installer\Http\Middleware\Locale;
+
+class InstallerServiceProvider extends ServiceProvider
+{
+    /**
+     * Register the service provider.
+     *
+     * @return void
+     */
+    public function register()
+    {
+        $this->registerCommands();
+    }
+
+    /**
+     * Bootstrap the application events.
+     *
+     * @return void
+     */
+    public function boot(Router $router)
+    {
+        $router->middlewareGroup('install', [CanInstall::class]);
+
+        $router->aliasMiddleware('installer_locale', Locale::class);
+
+        $this->loadRoutesFrom(__DIR__.'/../Routes/web.php');
+
+        $this->loadViewsFrom(__DIR__.'/../Resources/views', 'installer');
+
+        $this->loadTranslationsFrom(__DIR__.'/../Resources/lang', 'installer');
+
+        Event::listen('bagisto.installed', 'Wasl\Installer\Listeners\Installer@installed');
+    }
+
+    /**
+     * Register the Installer Commands of this package.
+     */
+    protected function registerCommands(): void
+    {
+        if ($this->app->runningInConsole()) {
+            $this->commands([
+                InstallerCommand::class,
+            ]);
+        }
+    }
+}

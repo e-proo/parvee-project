@@ -140,7 +140,7 @@ Use:
 OR
 
 ```diff
-+ use Webkul\Core\Facades\Core;
++ use Wasl\Core\Facades\Core;
 
 + Core::getAllChannels();
 ```
@@ -159,7 +159,7 @@ We have removed all the publishable registries from the service provider, and we
 For instance, if you look at the **Core** package, there were previously four configuration files located in the `Config` folder of the package:
 
 ```diff
-- packages/Webkul/Core/src/Config/*.php
+- packages/Wasl/Core/src/Config/*.php
 ```
 
 These configuration files have now been moved to the root `config` folder:
@@ -260,7 +260,7 @@ The reason for this change is that we need to display customized pages based on 
 
 #### DataGrid
 
-##### The `Webkul\DataGrid\DataGrid` Class
+##### The `Wasl\DataGrid\DataGrid` Class
 
 **Impact Probability: Medium**
 

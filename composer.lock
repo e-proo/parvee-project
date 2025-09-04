@@ -10745,13 +10745,13 @@
                 "laravel": {
                     "aliases": [],
                     "providers": [
-                        "Webkul\\Faker\\Providers\\FakerServiceProvider"
+                        "Wasl\\Faker\\Providers\\FakerServiceProvider"
                     ]
                 }
             },
             "autoload": {
                 "psr-4": {
-                    "Webkul\\Faker\\": "src"
+                    "Wasl\\Faker\\": "src"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",

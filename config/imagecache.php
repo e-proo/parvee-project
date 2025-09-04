@@ -51,9 +51,9 @@ return [
      */
 
     'templates' => [
-        'small'  => 'Webkul\Shop\CacheFilters\Small',
-        'medium' => 'Webkul\Shop\CacheFilters\Medium',
-        'large'  => 'Webkul\Shop\CacheFilters\Large',
+        'small'  => 'Wasl\Shop\CacheFilters\Small',
+        'medium' => 'Wasl\Shop\CacheFilters\Medium',
+        'large'  => 'Wasl\Shop\CacheFilters\Large',
     ],
 
     /*

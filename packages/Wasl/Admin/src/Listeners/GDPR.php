@@ -1,0 +1,40 @@
+<?php
+
+namespace Wasl\Admin\Listeners;
+
+use Illuminate\Support\Facades\Mail;
+use Wasl\Admin\Mail\Customer\GDPR\NewRequestNotification;
+use Wasl\Admin\Mail\Customer\GDPR\StatusUpdateNotification;
+
+class GDPR extends Base
+{
+    /**
+     * Send mail on creating GDPR request
+     *
+     * @param  \Wasl\GDPR\Models\GDPRDataRequest  $gdprRequest
+     * @return void
+     */
+    public function afterGdprRequestCreated($gdprRequest)
+    {
+        try {
+            Mail::queue(new NewRequestNotification($gdprRequest));
+        } catch (\Exception $e) {
+            report($e);
+        }
+    }
+
+    /**
+     * Send mail on creating GDPR request
+     *
+     * @param  \Wasl\GDPR\Models\GDPRDataRequest  $gdprRequest
+     * @return void
+     */
+    public function afterGdprRequestUpdated($gdprRequest)
+    {
+        try {
+            Mail::queue(new StatusUpdateNotification($gdprRequest));
+        } catch (\Exception $e) {
+            report($e);
+        }
+    }
+}
