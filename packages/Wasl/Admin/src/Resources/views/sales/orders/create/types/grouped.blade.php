@@ -1,11 +1,11 @@
-{!! view_render_event('bagisto.admin.sales.order.create.types.grouped.before') !!}
+{!! view_render_event('admin.sales.order.create.types.grouped.before') !!}
 
 <v-product-grouped-options
     :errors="errors"
     :product-options="selectedProductOptions"
 ></v-product-grouped-options>
 
-{!! view_render_event('bagisto.admin.sales.order.create.types.grouped.after') !!}
+{!! view_render_event('admin.sales.order.create.types.grouped.after') !!}
 
 @pushOnce('scripts')
     <script

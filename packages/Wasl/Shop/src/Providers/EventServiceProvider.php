@@ -51,6 +51,12 @@ class EventServiceProvider extends ServiceProvider
         /**
          * Sales related events.
          */
+        // 'shop.components.products.card.name.before'=>[
+        //     [Order::class, 'name' ],
+        // ],
+        // 'shop.customers.account.orders.list.before'=>[
+        //     [Order::class, 'handle'],
+        // ],
         'checkout.order.save.after' => [
             [Order::class, 'afterCreated'],
         ],

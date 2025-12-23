@@ -1,4 +1,4 @@
-{!! view_render_event('bagisto.admin.sales.order.create.cart.items.before') !!}
+{!! view_render_event('admin.sales.order.create.cart.items.before') !!}
 
 <!-- Vue JS Component -->
 <v-cart-items
@@ -12,7 +12,7 @@
     <x-admin::shimmer.sales.orders.create.cart.items />
 </v-cart-items>
 
-{!! view_render_event('bagisto.admin.sales.order.create.cart.items.after') !!}
+{!! view_render_event('admin.sales.order.create.cart.items.after') !!}
 
 @pushOnce('scripts')
     <script

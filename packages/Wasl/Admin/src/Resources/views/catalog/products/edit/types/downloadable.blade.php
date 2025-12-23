@@ -1,10 +1,10 @@
-{!! view_render_event('bagisto.admin.catalog.product.edit.form.types.downloadable.before', ['product' => $product]) !!}
+{!! view_render_event('admin.catalog.product.edit.form.types.downloadable.before', ['product' => $product]) !!}
 
 <v-downloadable-links :errors="errors"></v-downloadable-links>
 
 <v-downloadable-samples :errors="errors"></v-downloadable-samples>
 
-{!! view_render_event('bagisto.admin.catalog.product.edit.form.types.downloadable.after', ['product' => $product]) !!}
+{!! view_render_event('admin.catalog.product.edit.form.types.downloadable.after', ['product' => $product]) !!}
 
 @pushOnce('scripts')
     <script

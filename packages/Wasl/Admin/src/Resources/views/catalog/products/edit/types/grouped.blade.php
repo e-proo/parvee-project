@@ -1,8 +1,8 @@
-{!! view_render_event('bagisto.admin.catalog.product.edit.form.types.grouped.before', ['product' => $product]) !!}
+{!! view_render_event('admin.catalog.product.edit.form.types.grouped.before', ['product' => $product]) !!}
 
 <v-group-products :errors="errors"></v-group-products>
 
-{!! view_render_event('bagisto.admin.catalog.product.edit.form.types.grouped.after', ['product' => $product]) !!}
+{!! view_render_event('admin.catalog.product.edit.form.types.grouped.after', ['product' => $product]) !!}
 
 @pushOnce('scripts')
     <script

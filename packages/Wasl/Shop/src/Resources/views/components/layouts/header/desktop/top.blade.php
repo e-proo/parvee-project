@@ -1,4 +1,4 @@
-{!! view_render_event('bagisto.shop.components.layouts.header.desktop.top.before') !!}
+{!! view_render_event('shop.components.layouts.header.desktop.top.before') !!}
 
 <v-topbar>
     <!-- Shimmer Effect -->
@@ -48,7 +48,7 @@
     </div>
 </v-topbar>
 
-{!! view_render_event('bagisto.shop.components.layouts.header.desktop.top.after') !!}
+{!! view_render_event('shop.components.layouts.header.desktop.top.after') !!}
 
 @pushOnce('scripts')
     <script
@@ -56,7 +56,7 @@
         id="v-topbar-template"
     >
         <div class="flex w-full items-center justify-between border border-b border-l-0 border-r-0 border-t-0 px-16">
-            {!! view_render_event('bagisto.shop.components.layouts.header.desktop.top.currency_switcher.before') !!}
+            {!! view_render_event('shop.components.layouts.header.desktop.top.currency_switcher.before') !!}
 
             <!-- Currency Switcher -->
             <x-shop::dropdown position="bottom-{{ core()->getCurrentLocale()->direction === 'ltr' ? 'left' : 'right' }}">
@@ -86,7 +86,7 @@
                 </x-slot>
             </x-shop::dropdown>
 
-            {!! view_render_event('bagisto.shop.components.layouts.header.desktop.top.currency_switcher.after') !!}
+            {!! view_render_event('shop.components.layouts.header.desktop.top.currency_switcher.after') !!}
 
             <p class="py-3 text-xs font-medium">
                 {{ core()->getConfigData('general.content.header_offer.title') }}
@@ -100,7 +100,7 @@
                 </a>
             </p>
 
-            {!! view_render_event('bagisto.shop.components.layouts.header.desktop.top.locale_switcher.before') !!}
+            {!! view_render_event('shop.components.layouts.header.desktop.top.locale_switcher.before') !!}
 
             <!-- Locales Switcher -->
             <x-shop::dropdown position="bottom-{{ core()->getCurrentLocale()->direction === 'ltr' ? 'right' : 'left' }}">
@@ -141,7 +141,7 @@
                 </x-slot>
             </x-shop::dropdown>
 
-            {!! view_render_event('bagisto.shop.components.layouts.header.desktop.top.locale_switcher.after') !!}
+            {!! view_render_event('shop.components.layouts.header.desktop.top.locale_switcher.after') !!}
         </div>
     </script>
 

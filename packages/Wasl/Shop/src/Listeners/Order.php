@@ -9,6 +9,18 @@ use Wasl\Shop\Mail\Order\CreatedNotification;
 
 class Order extends Base
 {
+
+
+    public function handle()
+    {
+        echo "<div class='bg-yellow-100 p-4 mb-4'>ملاحظة: هذه إضافة قبل الطلبات</div>";
+    }
+
+    public function name()
+    {
+        echo "<p class='bg-yellow-100 p-1'>اسم المنتج </p>";
+    }
+
     /**
      * After order is created
      *

@@ -12,7 +12,7 @@
 >
     <head>
 
-        {!! view_render_event('bagisto.shop.layout.head.before') !!}
+        {!! view_render_event('shop.layout.head.before') !!}
 
         <title>{{ $title ?? '' }}</title>
 
@@ -82,12 +82,12 @@
             </script>
         @endif
 
-        {!! view_render_event('bagisto.shop.layout.head.after') !!}
+        {!! view_render_event('shop.layout.head.after') !!}
 
     </head>
 
     <body>
-        {!! view_render_event('bagisto.shop.layout.body.before') !!}
+        {!! view_render_event('shop.layout.body.before') !!}
 
         <a
             href="#main"
@@ -115,14 +115,14 @@
                 <x-shop::layouts.cookie />
             @endif
 
-            {!! view_render_event('bagisto.shop.layout.content.before') !!}
+            {!! view_render_event('shop.layout.content.before') !!}
 
             <!-- Page Content Blade Component -->
             <main id="main" class="bg-white">
                 {{ $slot }}
             </main>
 
-            {!! view_render_event('bagisto.shop.layout.content.after') !!}
+            {!! view_render_event('shop.layout.content.after') !!}
 
 
             <!-- Page Services Blade Component -->
@@ -136,11 +136,11 @@
             @endif
         </div>
 
-        {!! view_render_event('bagisto.shop.layout.body.after') !!}
+        {!! view_render_event('shop.layout.body.after') !!}
 
         @stack('scripts')
 
-        {!! view_render_event('bagisto.shop.layout.vue-app-mount.before') !!}
+        {!! view_render_event('shop.layout.vue-app-mount.before') !!}
         <script>
             /**
              * Load event, the purpose of using the event is to mount the application
@@ -153,7 +153,7 @@
             });
         </script>
 
-        {!! view_render_event('bagisto.shop.layout.vue-app-mount.after') !!}
+        {!! view_render_event('shop.layout.vue-app-mount.after') !!}
 
         <script type="text/javascript">
             {!! core()->getConfigData('general.content.custom_scripts.custom_javascript') !!}

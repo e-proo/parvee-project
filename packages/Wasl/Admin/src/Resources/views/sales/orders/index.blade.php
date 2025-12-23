@@ -12,7 +12,7 @@
         <div class="flex items-center gap-x-2.5">
             <x-admin::datagrid.export src="{{ route('admin.sales.orders.index') }}" />
 
-            {!! view_render_event('bagisto.admin.sales.orders.create.before') !!}
+            {!! view_render_event('admin.sales.orders.create.before') !!}
 
             @if (bouncer()->hasPermission('sales.orders.create'))
                 <button
@@ -23,7 +23,7 @@
                 </button>
             @endif
 
-            {!! view_render_event('bagisto.admin.sales.orders.create.after') !!}
+            {!! view_render_event('admin.sales.orders.create.after') !!}
         </div>
     </div>
 

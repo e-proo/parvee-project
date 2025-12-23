@@ -12,7 +12,7 @@
             <!-- Export Modal -->
             <x-admin::datagrid.export :src="route('admin.catalog.products.index')" />
 
-            {!! view_render_event('bagisto.admin.catalog.products.create.before') !!}
+            {!! view_render_event('admin.catalog.products.create.before') !!}
 
             @if (bouncer()->hasPermission('catalog.products.create'))
                 <v-create-product-form>
@@ -26,11 +26,11 @@
                 </v-create-product-form>
             @endif
 
-            {!! view_render_event('bagisto.admin.catalog.products.create.after') !!}
+            {!! view_render_event('admin.catalog.products.create.after') !!}
         </div>
     </div>
 
-    {!! view_render_event('bagisto.admin.catalog.products.list.before') !!}
+    {!! view_render_event('admin.catalog.products.list.before') !!}
 
     <!-- Datagrid -->
     <x-admin::datagrid
@@ -264,7 +264,7 @@
         </template>
     </x-admin::datagrid>
 
-    {!! view_render_event('bagisto.admin.catalog.products.list.after') !!}
+    {!! view_render_event('admin.catalog.products.list.after') !!}
 
     @pushOnce('scripts')
         <script
@@ -310,7 +310,7 @@
                             <!-- Modal Content -->
                             <x-slot:content>
                                 <div v-show="! attributes.length">
-                                    {!! view_render_event('bagisto.admin.catalog.products.create_form.general.controls.before') !!}
+                                    {!! view_render_event('admin.catalog.products.create_form.general.controls.before') !!}
 
                                     <!-- Product Type -->
                                     <x-admin::form.control-group>
@@ -372,11 +372,11 @@
                                         <x-admin::form.control-group.error control-name="sku" />
                                     </x-admin::form.control-group>
 
-                                    {!! view_render_event('bagisto.admin.catalog.products.create_form.general.controls.after') !!}
+                                    {!! view_render_event('admin.catalog.products.create_form.general.controls.after') !!}
                                 </div>
 
                                 <div v-show="attributes.length">
-                                    {!! view_render_event('bagisto.admin.catalog.products.create_form.attributes.controls.before') !!}
+                                    {!! view_render_event('admin.catalog.products.create_form.attributes.controls.before') !!}
 
                                     <div
                                         class="mb-2.5"
@@ -404,7 +404,7 @@
                                         </div>
                                     </div>
 
-                                    {!! view_render_event('bagisto.admin.catalog.products.create_form.attributes.controls.after') !!}
+                                    {!! view_render_event('admin.catalog.products.create_form.attributes.controls.after') !!}
                                 </div>
                             </x-slot>
 

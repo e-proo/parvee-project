@@ -15,7 +15,7 @@
             v-if="mode != 'list'"
         >
             <div class="relative max-h-[300px] max-w-[291px] overflow-hidden max-md:max-h-60 max-md:max-w-full max-md:rounded-lg max-sm:max-h-[200px] max-sm:max-w-full">
-                {!! view_render_event('bagisto.shop.components.products.card.image.before') !!}
+                {!! view_render_event('shop.components.products.card.image.before') !!}
 
                 <!-- Product Image -->
                 <a
@@ -33,10 +33,10 @@
                     />
                 </a>
 
-                {!! view_render_event('bagisto.shop.components.products.card.image.after') !!}
+                {!! view_render_event('shop.components.products.card.image.after') !!}
                 
                 <!-- Product Ratings -->
-                {!! view_render_event('bagisto.shop.components.products.card.average_ratings.before') !!}
+                {!! view_render_event('shop.components.products.card.average_ratings.before') !!}
 
                 @if (core()->getConfigData('catalog.products.review.summary') == 'star_counts')
                     <x-shop::products.ratings
@@ -56,7 +56,7 @@
                     />
                 @endif
 
-                {!! view_render_event('bagisto.shop.components.products.card.average_ratings.after') !!}
+                {!! view_render_event('shop.components.products.card.average_ratings.after') !!}
 
                 <div class="action-items bg-black">
                     <!-- Product Sale Badge -->
@@ -77,7 +77,7 @@
 
                     <div class="opacity-0 transition-all duration-300 group-hover:bottom-0 group-hover:opacity-100 max-lg:opacity-100 max-sm:opacity-100">
 
-                        {!! view_render_event('bagisto.shop.components.products.card.wishlist_option.before') !!}
+                        {!! view_render_event('shop.components.products.card.wishlist_option.before') !!}
 
                         @if (core()->getConfigData('customer.settings.wishlist.wishlist_option'))
                             <span
@@ -91,9 +91,9 @@
                             </span>
                         @endif
 
-                        {!! view_render_event('bagisto.shop.components.products.card.wishlist_option.after') !!}
+                        {!! view_render_event('shop.components.products.card.wishlist_option.after') !!}
 
-                        {!! view_render_event('bagisto.shop.components.products.card.compare_option.before') !!}
+                        {!! view_render_event('shop.components.products.card.compare_option.before') !!}
 
                         @if (core()->getConfigData('catalog.products.settings.compare_option'))
                             <span
@@ -106,7 +106,7 @@
                             </span>
                         @endif
 
-                        {!! view_render_event('bagisto.shop.components.products.card.compare_option.after') !!}
+                        {!! view_render_event('shop.components.products.card.compare_option.after') !!}
 
                     </div>
                 </div>
@@ -115,16 +115,16 @@
             <!-- Product Information Section -->
             <div class="-mt-9 grid max-w-[291px] translate-y-9 content-start gap-2.5 bg-white p-2.5 transition-transform duration-300 ease-out group-hover:-translate-y-0 group-hover:rounded-t-lg max-md:relative max-md:mt-0 max-md:translate-y-0 max-md:gap-0 max-md:px-0 max-md:py-1.5 max-sm:min-w-[170px] max-sm:max-w-[192px]">
 
-                {!! view_render_event('bagisto.shop.components.products.card.name.before') !!}
+                {!! view_render_event('shop.components.products.card.name.before') !!}
 
                 <p class="break-all text-base font-medium max-md:mb-1.5 max-md:max-w-56 max-md:whitespace-break-spaces max-md:leading-6 max-sm:max-w-[192px] max-sm:text-sm max-sm:leading-4">
                     @{{ product.name }}
                 </p>
 
-                {!! view_render_event('bagisto.shop.components.products.card.name.after') !!}
+                {!! view_render_event('shop.components.products.card.name.after') !!}
 
                 <!-- Pricing -->
-                {!! view_render_event('bagisto.shop.components.products.card.price.before') !!}
+                {!! view_render_event('shop.components.products.card.price.before') !!}
 
                 <div
                     class="flex items-center gap-2.5 text-lg font-semibold max-sm:text-sm max-sm:leading-6"
@@ -132,12 +132,12 @@
                 >
                 </div>
 
-                {!! view_render_event('bagisto.shop.components.products.card.price.after') !!}
+                {!! view_render_event('shop.components.products.card.price.after') !!}
 
                 <!-- Product Actions Section -->
                 <div class="action-items flex items-center justify-between opacity-0 transition-all duration-300 ease-in-out group-hover:opacity-100 max-md:hidden">
                     @if (core()->getConfigData('sales.checkout.shopping_cart.cart_page'))
-                        {!! view_render_event('bagisto.shop.components.products.card.add_to_cart.before') !!}
+                        {!! view_render_event('shop.components.products.card.add_to_cart.before') !!}
 
                         <button
                             class="secondary-button w-full max-w-full p-2.5 text-sm font-medium max-sm:rounded-xl max-sm:p-2"
@@ -147,10 +147,10 @@
                             @lang('shop::app.components.products.card.add-to-cart')
                         </button>
 
-                        {!! view_render_event('bagisto.shop.components.products.card.add_to_cart.after') !!}
+                        {!! view_render_event('shop.components.products.card.add_to_cart.after') !!}
                     @endif
 
-                    {!! view_render_event('bagisto.shop.components.products.card.wishlist_option.before') !!}
+                    {!! view_render_event('shop.components.products.card.wishlist_option.before') !!}
 
                     @if (core()->getConfigData('customer.settings.wishlist.wishlist_option'))
                         <span
@@ -164,9 +164,9 @@
                         </span>
                     @endif
 
-                    {!! view_render_event('bagisto.shop.components.products.card.wishlist_option.after') !!}
+                    {!! view_render_event('shop.components.products.card.wishlist_option.after') !!}
 
-                    {!! view_render_event('bagisto.shop.components.products.card.compare_option.before') !!}
+                    {!! view_render_event('shop.components.products.card.compare_option.before') !!}
 
                     @if (core()->getConfigData('catalog.products.settings.compare_option'))
                         <span
@@ -179,7 +179,7 @@
                         </span>
                     @endif
 
-                    {!! view_render_event('bagisto.shop.components.products.card.compare_option.after') !!}
+                    {!! view_render_event('shop.components.products.card.compare_option.after') !!}
                 </div>
             </div>
         </div>
@@ -191,7 +191,7 @@
         >
             <div class="group relative max-h-[258px] max-w-[250px] overflow-hidden"> 
 
-                {!! view_render_event('bagisto.shop.components.products.card.image.before') !!}
+                {!! view_render_event('shop.components.products.card.image.before') !!}
 
                 <a :href="`{{ route('shop.product_or_category.index', '') }}/${product.url_key}`">
                     <x-shop::media.images.lazy
@@ -205,7 +205,7 @@
                     />
                 </a>
 
-                {!! view_render_event('bagisto.shop.components.products.card.image.after') !!}
+                {!! view_render_event('shop.components.products.card.image.after') !!}
 
                 <div class="action-items bg-black">
                     <p
@@ -224,7 +224,7 @@
 
                     <div class="opacity-0 transition-all duration-300 group-hover:bottom-0 group-hover:opacity-100 max-sm:opacity-100">
 
-                        {!! view_render_event('bagisto.shop.components.products.card.wishlist_option.before') !!}
+                        {!! view_render_event('shop.components.products.card.wishlist_option.before') !!}
 
                         @if (core()->getConfigData('customer.settings.wishlist.wishlist_option'))
                             <span 
@@ -238,9 +238,9 @@
                             </span>
                         @endif
 
-                        {!! view_render_event('bagisto.shop.components.products.card.wishlist_option.after') !!}
+                        {!! view_render_event('shop.components.products.card.wishlist_option.after') !!}
 
-                        {!! view_render_event('bagisto.shop.components.products.card.compare_option.before') !!}
+                        {!! view_render_event('shop.components.products.card.compare_option.before') !!}
 
                         @if (core()->getConfigData('catalog.products.settings.compare_option'))
                             <span
@@ -253,22 +253,22 @@
                             </span>
                         @endif
 
-                        {!! view_render_event('bagisto.shop.components.products.card.compare_option.after') !!}
+                        {!! view_render_event('shop.components.products.card.compare_option.after') !!}
                     </div>
                 </div>
             </div>
 
             <div class="grid content-start gap-4">
 
-                {!! view_render_event('bagisto.shop.components.products.card.name.before') !!}
+                {!! view_render_event('shop.components.products.card.name.before') !!}
 
                 <p class="text-base">
                     @{{ product.name }}
                 </p>
 
-                {!! view_render_event('bagisto.shop.components.products.card.name.after') !!}
+                {!! view_render_event('shop.components.products.card.name.after') !!}
 
-                {!! view_render_event('bagisto.shop.components.products.card.price.before') !!}
+                {!! view_render_event('shop.components.products.card.price.before') !!}
 
                 <div
                     class="flex gap-2.5 text-lg font-semibold"
@@ -276,7 +276,7 @@
                 >
                 </div>
 
-                {!! view_render_event('bagisto.shop.components.products.card.price.after') !!}
+                {!! view_render_event('shop.components.products.card.price.after') !!}
 
                 <!-- Needs to implement that in future -->
                 <div class="flex hidden gap-4">
@@ -287,7 +287,7 @@
                     </span>
                 </div>
 
-                {!! view_render_event('bagisto.shop.components.products.card.average_ratings.before') !!}
+                {!! view_render_event('shop.components.products.card.average_ratings.before') !!}
 
                 <p class="text-sm text-zinc-500">
                     <template  v-if="! product.ratings.total">
@@ -313,11 +313,11 @@
                     </template>
                 </p>
 
-                {!! view_render_event('bagisto.shop.components.products.card.average_ratings.after') !!}
+                {!! view_render_event('shop.components.products.card.average_ratings.after') !!}
 
                 @if (core()->getConfigData('sales.checkout.shopping_cart.cart_page'))
 
-                    {!! view_render_event('bagisto.shop.components.products.card.add_to_cart.before') !!}
+                    {!! view_render_event('shop.components.products.card.add_to_cart.before') !!}
 
                     <x-shop::button
                         class="primary-button whitespace-nowrap px-8 py-2.5"
@@ -327,7 +327,7 @@
                         @click="addToCart()"
                     />
 
-                    {!! view_render_event('bagisto.shop.components.products.card.add_to_cart.after') !!}
+                    {!! view_render_event('shop.components.products.card.add_to_cart.after') !!}
 
                 @endif
             </div>

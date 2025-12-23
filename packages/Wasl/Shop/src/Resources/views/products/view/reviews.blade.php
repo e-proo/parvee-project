@@ -1,4 +1,4 @@
-{!! view_render_event('bagisto.shop.products.view.reviews.after', ['product' => $product]) !!}
+{!! view_render_event('shop.products.view.reviews.after', ['product' => $product]) !!}
 
 <v-product-reviews>
     <div class="container max-1180:px-5">
@@ -6,7 +6,7 @@
     </div>
 </v-product-reviews>
 
-{!! view_render_event('bagisto.shop.products.view.reviews.after', ['product' => $product]) !!}
+{!! view_render_event('shop.products.view.reviews.after', ['product' => $product]) !!}
 
 @pushOnce('scripts')
     <!-- Product Review Template -->

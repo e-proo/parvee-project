@@ -7,11 +7,11 @@
     ])->get();
 @endphp
 
-{!! view_render_event('bagisto.admin.catalog.product.edit.form.types.bundle.before', ['product' => $product]) !!}
+{!! view_render_event('admin.catalog.product.edit.form.types.bundle.before', ['product' => $product]) !!}
 
 <v-bundle-options :errors="errors"></v-bundle-options>
 
-{!! view_render_event('bagisto.admin.catalog.product.edit.form.types.bundle.after', ['product' => $product]) !!}
+{!! view_render_event('admin.catalog.product.edit.form.types.bundle.after', ['product' => $product]) !!}
 
 @pushOnce('scripts')
     <script

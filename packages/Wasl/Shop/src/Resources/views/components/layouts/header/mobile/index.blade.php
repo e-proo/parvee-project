@@ -12,14 +12,14 @@
     <div class="flex w-full items-center justify-between">
         <!-- Left Navigation -->
         <div class="flex items-center gap-x-1.5">
-            {!! view_render_event('bagisto.shop.components.layouts.header.mobile.drawer.before') !!}
+            {!! view_render_event('shop.components.layouts.header.mobile.drawer.before') !!}
 
             <!-- Drawer -->
             <v-mobile-drawer></v-mobile-drawer>
 
-            {!! view_render_event('bagisto.shop.components.layouts.header.mobile.drawer.after') !!}
+            {!! view_render_event('shop.components.layouts.header.mobile.drawer.after') !!}
 
-            {!! view_render_event('bagisto.shop.components.layouts.header.mobile.logo.before') !!}
+            {!! view_render_event('shop.components.layouts.header.mobile.logo.before') !!}
 
             <a
                 href="{{ route('shop.home.index') }}"
@@ -34,13 +34,13 @@
                 >
             </a>
 
-            {!! view_render_event('bagisto.shop.components.layouts.header.mobile.logo.after') !!}
+            {!! view_render_event('shop.components.layouts.header.mobile.logo.after') !!}
         </div>
 
         <!-- Right Navigation -->
         <div>
             <div class="flex items-center gap-x-5 max-md:gap-x-4">
-                {!! view_render_event('bagisto.shop.components.layouts.header.mobile.compare.before') !!}
+                {!! view_render_event('shop.components.layouts.header.mobile.compare.before') !!}
 
                 @if($showCompare)
                     <a
@@ -51,15 +51,15 @@
                     </a>
                 @endif
 
-                {!! view_render_event('bagisto.shop.components.layouts.header.mobile.compare.after') !!}
+                {!! view_render_event('shop.components.layouts.header.mobile.compare.after') !!}
 
-                {!! view_render_event('bagisto.shop.components.layouts.header.mobile.mini_cart.before') !!}
+                {!! view_render_event('shop.components.layouts.header.mobile.mini_cart.before') !!}
 
                 @if(core()->getConfigData('sales.checkout.shopping_cart.cart_page'))
                     @include('shop::checkout.cart.mini-cart')
                 @endif
 
-                {!! view_render_event('bagisto.shop.components.layouts.header.mobile.mini_cart.after') !!}
+                {!! view_render_event('shop.components.layouts.header.mobile.mini_cart.after') !!}
 
                 <!-- For Large screens -->
                 <div class="max-md:hidden">
@@ -83,10 +83,10 @@
 
                                 <p class="mt-3 w-full border border-zinc-200"></p>
 
-                                {!! view_render_event('bagisto.shop.components.layouts.header.mobile.index.customers_action.before') !!}
+                                {!! view_render_event('shop.components.layouts.header.mobile.index.customers_action.before') !!}
 
                                 <div class="mt-6 flex gap-4">
-                                    {!! view_render_event('bagisto.shop.components.layouts.header.mobile.index.sign_in_button.before') !!}
+                                    {!! view_render_event('shop.components.layouts.header.mobile.index.sign_in_button.before') !!}
 
                                     <a
                                         href="{{ route('shop.customer.session.create') }}"
@@ -102,10 +102,10 @@
                                         @lang('shop::app.components.layouts.header.mobile.sign-up')
                                     </a>
 
-                                    {!! view_render_event('bagisto.shop.components.layouts.header.mobile.index.sign_in_button.after') !!}
+                                    {!! view_render_event('shop.components.layouts.header.mobile.index.sign_in_button.after') !!}
                                 </div>
 
-                                {!! view_render_event('bagisto.shop.components.layouts.header.mobile.index.customers_action.after') !!}
+                                {!! view_render_event('shop.components.layouts.header.mobile.index.customers_action.after') !!}
                             </x-slot>
                         @endguest
 
@@ -126,7 +126,7 @@
                                 <p class="mt-3 w-full border border-zinc-200"></p>
 
                                 <div class="mt-2.5 grid gap-1 pb-2.5">
-                                    {!! view_render_event('bagisto.shop.components.layouts.header.mobile.index.profile_dropdown.links.before') !!}
+                                    {!! view_render_event('shop.components.layouts.header.mobile.index.profile_dropdown.links.before') !!}
 
                                     <a
                                         class="cursor-pointer px-5 py-2 text-base"
@@ -168,7 +168,7 @@
                                         </a>
                                     @endauth
 
-                                    {!! view_render_event('bagisto.shop.components.layouts.header.mobile.index.profile_dropdown.links.after') !!}
+                                    {!! view_render_event('shop.components.layouts.header.mobile.index.profile_dropdown.links.after') !!}
                                 </div>
                             </x-slot>
                         @endauth
@@ -200,7 +200,7 @@
         </div>
     </div>
 
-    {!! view_render_event('bagisto.shop.components.layouts.header.mobile.search.before') !!}
+    {!! view_render_event('shop.components.layouts.header.mobile.search.before') !!}
 
     <!-- Serach Catalog Form -->
     <form action="{{ route('shop.search.index') }}" class="flex w-full items-center">
@@ -229,7 +229,7 @@
         </div>
     </form>
 
-    {!! view_render_event('bagisto.shop.components.layouts.header.mobile.search.after') !!}
+    {!! view_render_event('shop.components.layouts.header.mobile.search.after') !!}
 </div>
 
 @pushOnce('scripts')
@@ -288,12 +288,12 @@
                     </div>
                 </div>
 
-                {!! view_render_event('bagisto.shop.components.layouts.header.mobile.drawer.categories.before') !!}
+                {!! view_render_event('shop.components.layouts.header.mobile.drawer.categories.before') !!}
 
                 <!-- Mobile category view -->
                 <v-mobile-category ref="mobileCategory"></v-mobile-category>
 
-                {!! view_render_event('bagisto.shop.components.layouts.header.mobile.drawer.categories.after') !!}
+                {!! view_render_event('shop.components.layouts.header.mobile.drawer.categories.after') !!}
             </x-slot>
 
             <x-slot:footer>

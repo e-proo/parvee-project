@@ -6,11 +6,11 @@
         ])->get();
     @endphp
 
-    {!! view_render_event('bagisto.admin.catalog.product.edit.form.types.simple.customizable-options.before', ['product' => $product]) !!}
+    {!! view_render_event('admin.catalog.product.edit.form.types.simple.customizable-options.before', ['product' => $product]) !!}
 
     <v-customizable-options :errors="errors"></v-customizable-options>
 
-    {!! view_render_event('bagisto.admin.catalog.product.edit.form.types.simple.customizable-options.after', ['product' => $product]) !!}
+    {!! view_render_event('admin.catalog.product.edit.form.types.simple.customizable-options.after', ['product' => $product]) !!}
 
     @pushOnce('scripts')
         <script

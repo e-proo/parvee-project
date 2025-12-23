@@ -57,6 +57,7 @@ class ProductController extends Controller
         }
 
         $families = $this->attributeFamilyRepository->all();
+        // @dd($families);
 
         return view('admin::catalog.products.index', compact('families'));
     }
@@ -137,7 +138,12 @@ class ProductController extends Controller
      */
     public function edit(int $id)
     {
-        $product = $this->productRepository->findOrFail($id);
+        $product = $this->productRepository->find($id);
+
+        if ( ! $product ) {
+           session()->flash('warning', trans('admin::app.catalog.products.not-found'));
+           return redirect()->route('admin.catalog.products.index'); 
+        }
 
         return view('admin::catalog.products.edit', compact('product'));
     }

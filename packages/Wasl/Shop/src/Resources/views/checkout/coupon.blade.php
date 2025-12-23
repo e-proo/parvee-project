@@ -16,7 +16,7 @@
                 @{{ cart.coupon_code ? "@lang('shop::app.checkout.coupon.applied')" : "@lang('shop::app.checkout.coupon.discount')" }}
             </p>
 
-            {!! view_render_event('bagisto.shop.checkout.cart.coupon.before') !!}
+            {!! view_render_event('shop.checkout.cart.coupon.before') !!}
 
             <p class="text-base font-medium max-sm:text-sm">
                 <!-- Apply Coupon Form -->
@@ -26,7 +26,7 @@
                 >
                     <!-- Apply coupon form -->
                     <form @submit="handleSubmit($event, applyCoupon)">
-                        {!! view_render_event('bagisto.shop.checkout.cart.coupon.coupon_form_controls.before') !!}
+                        {!! view_render_event('shop.checkout.cart.coupon.coupon_form_controls.before') !!}
 
                         <!-- Apply coupon modal -->
                         <x-shop::modal ref="couponModel">
@@ -91,7 +91,7 @@
                             </x-slot>
                         </x-shop::modal>
 
-                        {!! view_render_event('bagisto.shop.checkout.cart.coupon.coupon_form_controls.after') !!}
+                        {!! view_render_event('shop.checkout.cart.coupon.coupon_form_controls.after') !!}
                     </form>
                 </x-shop::form>
 
@@ -116,7 +116,7 @@
                 </div>
             </p>
 
-            {!! view_render_event('bagisto.shop.checkout.cart.coupon.after') !!}
+            {!! view_render_event('shop.checkout.cart.coupon.after') !!}
         </div>
     </script>
 

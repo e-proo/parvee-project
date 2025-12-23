@@ -30,3 +30,6 @@ yarn.lock
 yarn-error.log
 /test-results
 /playwright-report
+/node_modules
+/packages/Wasl/Admin/node_modules
+/packages/Wasl/Shop/node_modules

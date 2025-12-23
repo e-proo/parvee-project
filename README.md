@@ -1,4 +1,4 @@
-<p align="center">
+'<p align="center">
     <a href="http://www.bagisto.com"><img src="https://bagisto.com/wp-content/themes/bagisto/images/logo.png" alt="Total Downloads"></a>
 </p>
 
@@ -19,7 +19,6 @@
 <p align="center">
     ➡️ <a href="https://bagisto.com/en/">Website</a> | <a href="https://devdocs.bagisto.com/">Documentation</a> | <a href="https://Wasl.com/blog/laravel-ecommerce-website/">Installation Guide</a> | <a href="https://devdocs.bagisto.com/2.2/introduction/docker.html">Docker Installation</a>  | <a href="https://forums.bagisto.com/">Forums</a> | <a href="https://www.facebook.com/groups/bagisto/">Community</a> ⬅️
 </p>
-
 
 <p align="center" style="display: inline;">
     <img class="flag-img" src="https://flagicons.lipis.dev/flags/4x3/ar.svg" alt="Arabic" width="24" height="24">
@@ -66,9 +65,9 @@ You can also deploy Bagisto quickly using our pre-configured Amazon Machine Imag
 
 This AMI allows you to get started with Bagisto on a cloud environment without manual setup. Ideal for scalable production or testing environments.
 
-# Accelerate Your Online Store Launch with the Bagisto Starter Pack!
+# Accelerate Your Online Store Launch with the Bagisto Starter Pack
 
-Empower your e-commerce journey with the [Bagisto Starter Pack](https://store.Wasl.com/bagisto-starter-pack.html), streamlining setup and integration for a seamless online store launch. Get ready to unlock success in the digital marketplace! 
+Empower your e-commerce journey with the [Bagisto Starter Pack](https://store.Wasl.com/bagisto-starter-pack.html), streamlining setup and integration for a seamless online store launch. Get ready to unlock success in the digital marketplace!
 
 # Headless Commerce
 
@@ -88,11 +87,11 @@ Develop and deploy your next headless commerce storefronts with Next JS and Bagi
 
 # Open Source Mobile eCommerce
 
-Revolutionize Your Online Store with Bagisto's Open Source eCommerce Mobile 
+Revolutionize Your Online Store with Bagisto's Open Source eCommerce Mobile
 
 ![enter image description here](https://raw.githubusercontent.com/bagisto/temp-media/master/open-source-ecommerce-mobile.png)
 
-Mobile eCommerce powered by Flutter & Laravel: https://github.com/bagisto/opensource-ecommerce-mobile-app
+Mobile eCommerce powered by Flutter & Laravel: <https://github.com/bagisto/opensource-ecommerce-mobile-app>
 
 # AI Powered eCommerce
 
@@ -128,9 +127,11 @@ Get Bagisto support on [Facebook Group](https://www.facebook.com/groups/bagisto)
 Would like to help us build the most developer-friendly E-Commerce platform? Start by reading our [Contributing Guide](https://github.com/bagisto/bagisto/blob/master/.github/CONTRIBUTING.md)!
 
 # License
+
 Bagisto is a fully open-source Laravel eCommerce framework that will always remain free under the [MIT License](https://github.com/bagisto/bagisto/blob/2.3/LICENSE).
 
 # Security Vulnerabilities
+
 If you think that you have found a security issue in Bagisto, please do not use the issue tracker and do not post it publicly. Instead, all security issues must be sent to [mailto:support@bagisto.com](mailto:support@bagisto.com).
 
 # Contributors
@@ -160,3 +161,4 @@ Support this project by becoming a sponsor. Your logo will show up here with a l
         <img src="https://images.opencollective.com/e-ventures1/7d61db2/logo.png" height="75">
     </a>
 </kbd>
+'

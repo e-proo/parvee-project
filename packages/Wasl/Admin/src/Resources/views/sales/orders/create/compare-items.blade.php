@@ -1,4 +1,4 @@
-{!! view_render_event('bagisto.admin.sales.order.create.compare_items.before') !!}
+{!! view_render_event('admin.sales.order.create.compare_items.before') !!}
 
 <!-- Vue JS Component -->
 <v-compare-items
@@ -9,7 +9,7 @@
     <x-admin::shimmer.sales.orders.create.items />
 </v-compare-items>
 
-{!! view_render_event('bagisto.admin.sales.order.create.compare_items.after') !!}
+{!! view_render_event('admin.sales.order.create.compare_items.after') !!}
 
 
 @pushOnce('scripts')

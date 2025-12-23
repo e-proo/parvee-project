@@ -1354,6 +1354,7 @@ return [
             'product-copied'          => 'تم نسخ المنتج بنجاح',
             'saved-inventory-message' => 'تم حفظ المنتج بنجاح',
             'update-success'          => 'تم تحديث المنتج بنجاح',
+            'not-found'               => 'المنتج غير موجود',
         ],
 
         'attributes' => [

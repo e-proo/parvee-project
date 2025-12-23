@@ -1,4 +1,4 @@
-{!! view_render_event('bagisto.admin.sales.order.create.wishlist_items.before') !!}
+{!! view_render_event('admin.sales.order.create.wishlist_items.before') !!}
 
 <!-- Vue JS Component -->
 <v-wishlist-items
@@ -9,7 +9,7 @@
     <x-admin::shimmer.sales.orders.create.items />
 </v-wishlist-items>
 
-{!! view_render_event('bagisto.admin.sales.order.create.wishlist_items.after') !!}
+{!! view_render_event('admin.sales.order.create.wishlist_items.after') !!}
 
 
 @pushOnce('scripts')

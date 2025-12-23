@@ -1,6 +1,6 @@
 @inject ('productViewHelper', 'Wasl\Product\Helpers\View')
 
-{!! view_render_event('bagisto.shop.products.view.attributes.before', ['product' => $product]) !!}
+{!! view_render_event('shop.products.view.attributes.before', ['product' => $product]) !!}
 
 @if ($customAttributeValues = $productViewHelper->getAdditionalData($product))
     <accordian
@@ -52,4 +52,4 @@
     </accordian>
 @endif
 
-{!! view_render_event('bagisto.shop.products.view.attributes.after', ['product' => $product]) !!}
+{!! view_render_event('shop.products.view.attributes.after', ['product' => $product]) !!}

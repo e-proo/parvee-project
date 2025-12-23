@@ -136,7 +136,7 @@
         
                         <!-- Modal Content -->
                         <x-slot:content>
-                            {!! view_render_event('bagisto.admin.catalog.products.create_form.general.controls.before') !!}
+                            {!! view_render_event('admin.catalog.products.create_form.general.controls.before') !!}
 
                             <x-admin::form.control-group>
                                 <x-admin::form.control-group.label>
@@ -220,7 +220,7 @@
                                 </x-admin::form.control-group>
                             </div>
 
-                            {!! view_render_event('bagisto.admin.catalog.products.create_form.general.controls.before') !!}
+                            {!! view_render_event('admin.catalog.products.create_form.general.controls.before') !!}
                         </x-slot>
         
                         <!-- Modal Footer -->

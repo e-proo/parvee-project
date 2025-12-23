@@ -6,7 +6,7 @@
     <!-- Header -->
     <div class="grid">
         <div class="flex items-center justify-between gap-4 max-sm:flex-wrap">
-            {!! view_render_event('bagisto.admin.sales.order.title.before', ['order' => $order]) !!}
+            {!! view_render_event('admin.sales.order.title.before', ['order' => $order]) !!}
 
             <div class="flex items-center gap-2.5">
                 <p class="text-xl font-bold leading-6 text-gray-800 dark:text-white">
@@ -19,7 +19,7 @@
                 </span>
             </div>
 
-            {!! view_render_event('bagisto.admin.sales.order.title.after', ['order' => $order]) !!}
+            {!! view_render_event('admin.sales.order.title.after', ['order' => $order]) !!}
 
             <!-- Back Button -->
             <a
@@ -33,7 +33,7 @@
 
     <div class="mt-5 flex-wrap items-center justify-between gap-x-1 gap-y-2">
         <div class="flex gap-1.5">
-            {!! view_render_event('bagisto.admin.sales.order.page_action.before', ['order' => $order]) !!}
+            {!! view_render_event('admin.sales.order.page_action.before', ['order' => $order]) !!}
 
             @if (
                 $order->canReorder()
@@ -106,14 +106,14 @@
                 </div>
             @endif
 
-            {!! view_render_event('bagisto.admin.sales.order.page_action.after', ['order' => $order]) !!}
+            {!! view_render_event('admin.sales.order.page_action.after', ['order' => $order]) !!}
         </div>
 
         <!-- Order details -->
         <div class="mt-3.5 flex gap-2.5 max-xl:flex-wrap">
             <!-- Left Component -->
             <div class="flex flex-1 flex-col gap-2 max-xl:flex-auto">
-                {!! view_render_event('bagisto.admin.sales.order.left_component.before', ['order' => $order]) !!}
+                {!! view_render_event('admin.sales.order.left_component.before', ['order' => $order]) !!}
 
                 <div class="box-shadow rounded bg-white dark:bg-gray-900">
                     <div class="flex justify-between p-4">
@@ -129,7 +129,7 @@
                     <!-- Order items -->
                     <div class="grid">
                         @foreach ($order->items as $item)
-                            {!! view_render_event('bagisto.admin.sales.order.list.before', ['order' => $order]) !!}
+                            {!! view_render_event('admin.sales.order.list.before', ['order' => $order]) !!}
 
                             <div class="flex justify-between gap-2.5 border-b border-slate-300 px-4 py-6 dark:border-gray-800">
                                 <div class="flex gap-2.5">
@@ -263,7 +263,7 @@
                                 </div>
                             </div>
 
-                            {!! view_render_event('bagisto.admin.sales.order.list.after', ['order' => $order]) !!}
+                            {!! view_render_event('admin.sales.order.list.after', ['order' => $order]) !!}
 
                         @endforeach
                     </div>
@@ -271,7 +271,7 @@
                     <div class="mt-4 flex flex-auto justify-end p-4">
                         <div class="grid max-w-max gap-2 text-sm">
 
-                            {!! view_render_event('bagisto.admin.sales.order.view.subtotal.before') !!}
+                            {!! view_render_event('admin.sales.order.view.subtotal.before') !!}
 
                             <!-- Sub Total -->
                             @if (core()->getConfigData('sales.taxes.sales.display_subtotal') == 'including_tax')
@@ -316,9 +316,9 @@
                                 </div>
                             @endif
 
-                            {!! view_render_event('bagisto.admin.sales.order.view.subtotal.after') !!}
+                            {!! view_render_event('admin.sales.order.view.subtotal.after') !!}
 
-                            {!! view_render_event('bagisto.admin.sales.order.view.shipping.before') !!}
+                            {!! view_render_event('admin.sales.order.view.shipping.before') !!}
 
                             <!-- Shipping And Handling -->
                             @if ($haveStockableItems = $order->haveStockableItems())
@@ -365,9 +365,9 @@
                                 @endif
                             @endif
 
-                            {!! view_render_event('bagisto.admin.sales.order.view.shipping.after') !!}
+                            {!! view_render_event('admin.sales.order.view.shipping.after') !!}
 
-                            {!! view_render_event('bagisto.admin.sales.order.view.tax-amount.before') !!}
+                            {!! view_render_event('admin.sales.order.view.tax-amount.before') !!}
 
                             <!-- Tax Amount -->
                             <div class="flex w-full justify-between gap-x-5">
@@ -380,9 +380,9 @@
                                 </p>
                             </div>
 
-                            {!! view_render_event('bagisto.admin.sales.order.view.tax-amount.after') !!}
+                            {!! view_render_event('admin.sales.order.view.tax-amount.after') !!}
 
-                            {!! view_render_event('bagisto.admin.sales.order.view.discount.before') !!}
+                            {!! view_render_event('admin.sales.order.view.discount.before') !!}
 
                             <!-- Discount -->
                             <div class="flex w-full justify-between gap-x-5">
@@ -395,9 +395,9 @@
                                 </p>
                             </div>
 
-                            {!! view_render_event('bagisto.admin.sales.order.view.discount.after') !!}
+                            {!! view_render_event('admin.sales.order.view.discount.after') !!}
 
-                            {!! view_render_event('bagisto.admin.sales.order.view.grand-total.before') !!}
+                            {!! view_render_event('admin.sales.order.view.grand-total.before') !!}
 
                             <!-- Grand Total -->
                             <div class="flex w-full justify-between gap-x-5">
@@ -410,9 +410,9 @@
                                 </p>
                             </div>
 
-                            {!! view_render_event('bagisto.admin.sales.order.view.grand-total.after') !!}
+                            {!! view_render_event('admin.sales.order.view.grand-total.after') !!}
 
-                            {!! view_render_event('bagisto.admin.sales.order.view.total-paid.before') !!}
+                            {!! view_render_event('admin.sales.order.view.total-paid.before') !!}
 
                             <!-- Total Paid -->
                             <div class="flex w-full justify-between gap-x-5">
@@ -425,9 +425,9 @@
                                 </p>
                             </div>
 
-                            {!! view_render_event('bagisto.admin.sales.order.view.total-paid.after') !!}
+                            {!! view_render_event('admin.sales.order.view.total-paid.after') !!}
 
-                            {!! view_render_event('bagisto.admin.sales.order.view.total-refunded.before') !!}
+                            {!! view_render_event('admin.sales.order.view.total-refunded.before') !!}
 
                             <!-- Total Refund -->
                             <div class="flex w-full justify-between gap-x-5">
@@ -440,9 +440,9 @@
                                 </p>
                             </div>
 
-                            {!! view_render_event('bagisto.admin.sales.order.view.total-refunded.after') !!}
+                            {!! view_render_event('admin.sales.order.view.total-refunded.after') !!}
 
-                            {!! view_render_event('bagisto.admin.sales.order.view.total-due.before') !!}
+                            {!! view_render_event('admin.sales.order.view.total-due.before') !!}
 
                             <!-- Total Due -->
                             <div class="flex w-full justify-between gap-x-5 font-semibold">
@@ -461,7 +461,7 @@
                                 @endif
                             </div>
 
-                            {!! view_render_event('bagisto.admin.sales.order.view.total-due.after') !!}
+                            {!! view_render_event('admin.sales.order.view.total-due.after') !!}
 
                         </div>
                     </div>
@@ -554,12 +554,12 @@
                     @endforeach
                 </div>
 
-                {!! view_render_event('bagisto.admin.sales.order.left_component.after', ['order' => $order]) !!}
+                {!! view_render_event('admin.sales.order.left_component.after', ['order' => $order]) !!}
             </div>
 
             <!-- Right Component -->
             <div class="flex w-[360px] max-w-full flex-col gap-2 max-sm:w-full">
-                {!! view_render_event('bagisto.admin.sales.order.right_component.before', ['order' => $order]) !!}
+                {!! view_render_event('admin.sales.order.right_component.before', ['order' => $order]) !!}
 
                 <!-- Customer and address information -->
                 <x-admin::accordion>
@@ -576,19 +576,19 @@
                                     {{ $order->customer_full_name }}
                                 </p>
 
-                                {!! view_render_event('bagisto.admin.sales.order.customer_full_name.after', ['order' => $order]) !!}
+                                {!! view_render_event('admin.sales.order.customer_full_name.after', ['order' => $order]) !!}
 
                                 <p class="text-gray-600 dark:text-gray-300">
                                     {{ $order->customer_email }}
                                 </p>
 
-                                {!! view_render_event('bagisto.admin.sales.order.customer_email.after', ['order' => $order]) !!}
+                                {!! view_render_event('admin.sales.order.customer_email.after', ['order' => $order]) !!}
 
                                 <p class="text-gray-600 dark:text-gray-300">
                                     @lang('admin::app.sales.orders.view.customer-group') : {{ $order->is_guest ? core()->getGuestCustomerGroup()?->name : ($order->customer->group->name ?? '') }}
                                 </p>
 
-                                {!! view_render_event('bagisto.admin.sales.order.customer_group.after', ['order' => $order]) !!}
+                                {!! view_render_event('admin.sales.order.customer_group.after', ['order' => $order]) !!}
                             </div>
                         </div>
 
@@ -606,7 +606,7 @@
 
                                 @include ('admin::sales.address', ['address' => $order->billing_address])
 
-                                {!! view_render_event('bagisto.admin.sales.order.billing_address.after', ['order' => $order]) !!}
+                                {!! view_render_event('admin.sales.order.billing_address.after', ['order' => $order]) !!}
                             </div>
                         @endif
 
@@ -622,7 +622,7 @@
 
                             @include ('admin::sales.address', ['address' => $order->shipping_address])
 
-                            {!! view_render_event('bagisto.admin.sales.order.shipping_address.after', ['order' => $order]) !!}
+                            {!! view_render_event('admin.sales.order.shipping_address.after', ['order' => $order]) !!}
                         @endif
                     </x-slot>
                 </x-admin::accordion>
@@ -652,28 +652,28 @@
                             </div>
 
                             <div class="flex flex-col gap-y-1.5">
-                                {!! view_render_event('bagisto.admin.sales.order.created_at.before', ['order' => $order]) !!}
+                                {!! view_render_event('admin.sales.order.created_at.before', ['order' => $order]) !!}
 
                                 <!-- Order Date -->
                                 <p class="text-gray-600 dark:text-gray-300">
                                     {{core()->formatDate($order->created_at) }}
                                 </p>
 
-                                {!! view_render_event('bagisto.admin.sales.order.created_at.after', ['order' => $order]) !!}
+                                {!! view_render_event('admin.sales.order.created_at.after', ['order' => $order]) !!}
 
                                 <!-- Order Status -->
                                 <p class="text-gray-600 dark:text-gray-300">
                                     {{$order->status_label}}
                                 </p>
 
-                                {!! view_render_event('bagisto.admin.sales.order.status_label.after', ['order' => $order]) !!}
+                                {!! view_render_event('admin.sales.order.status_label.after', ['order' => $order]) !!}
 
                                 <!-- Order Channel -->
                                 <p class="text-gray-600 dark:text-gray-300">
                                     {{$order->channel_name}}
                                 </p>
 
-                                {!! view_render_event('bagisto.admin.sales.order.channel_name.after', ['order' => $order]) !!}
+                                {!! view_render_event('admin.sales.order.channel_name.after', ['order' => $order]) !!}
                             </div>
                         </div>
                     </x-slot>
@@ -720,7 +720,7 @@
                                 </p>
                             @endif
 
-                            {!! view_render_event('bagisto.admin.sales.order.payment-method.after', ['order' => $order]) !!}
+                            {!! view_render_event('admin.sales.order.payment-method.after', ['order' => $order]) !!}
                         </div>
 
                         <!-- Shipping Method and Price Details -->
@@ -745,7 +745,7 @@
                                 </p>
                             </div>
 
-                            {!! view_render_event('bagisto.admin.sales.order.shipping-method.after', ['order' => $order]) !!}
+                            {!! view_render_event('admin.sales.order.shipping-method.after', ['order' => $order]) !!}
                         @endif
                     </x-slot>
                 </x-admin::accordion>
@@ -897,7 +897,7 @@
                     </x-slot>
                 </x-admin::accordion>
 
-                {!! view_render_event('bagisto.admin.sales.order.right_component.after', ['order' => $order]) !!}
+                {!! view_render_event('admin.sales.order.right_component.after', ['order' => $order]) !!}
             </div>
         </div>
     </div>

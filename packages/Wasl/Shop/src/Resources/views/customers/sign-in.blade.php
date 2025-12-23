@@ -16,7 +16,7 @@
     </x-slot>
 
     <div class="container mt-20 max-1180:px-5 max-md:mt-12">
-        {!! view_render_event('bagisto.shop.customers.login.logo.before') !!}
+        {!! view_render_event('shop.customers.login.logo.before') !!}
 
         <!-- Company Logo -->
         <div class="flex items-center gap-x-14 max-[1180px]:gap-x-9">
@@ -34,7 +34,7 @@
             </a>
         </div>
 
-        {!! view_render_event('bagisto.shop.customers.login.logo.after') !!}
+        {!! view_render_event('shop.customers.login.logo.after') !!}
 
         <!-- Form Container -->
         <div class="m-auto w-full max-w-[870px] rounded-xl border border-zinc-200 p-16 px-[90px] max-md:px-8 max-md:py-8 max-sm:border-none max-sm:p-0">
@@ -46,12 +46,12 @@
                 @lang('shop::app.customers.login-form.form-login-text')
             </p>
 
-            {!! view_render_event('bagisto.shop.customers.login.before') !!}
+            {!! view_render_event('shop.customers.login.before') !!}
 
             <div class="mt-14 rounded max-sm:mt-8">
                 <x-shop::form :action="route('shop.customer.session.create')">
 
-                    {!! view_render_event('bagisto.shop.customers.login_form_controls.before') !!}
+                    {!! view_render_event('shop.customers.login_form_controls.before') !!}
 
                     <!-- Email -->
                     <x-shop::form.control-group>
@@ -146,12 +146,12 @@
                             @lang('shop::app.customers.login-form.button-title')
                         </button>
 
-                        {!! view_render_event('bagisto.shop.customers.login_form_controls.after') !!}
+                        {!! view_render_event('shop.customers.login_form_controls.after') !!}
                     </div>
                 </x-shop::form>
             </div>
 
-            {!! view_render_event('bagisto.shop.customers.login.after') !!}
+            {!! view_render_event('shop.customers.login.after') !!}
 
             <p class="mt-5 font-medium text-zinc-500 max-sm:text-center max-sm:text-sm">
                 @lang('shop::app.customers.login-form.new-customer')

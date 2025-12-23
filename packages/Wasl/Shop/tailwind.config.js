@@ -29,6 +29,10 @@ module.exports = {
 
         extend: {
             colors: {
+                
+                gold: "#FFB800",
+                lightGray: "#F5F5F5",
+                grayishBlue: "#6E7191",
                 navyBlue: "#060C3B",
                 lightOrange: "#F6F2EB",
                 darkGreen: '#40994A',

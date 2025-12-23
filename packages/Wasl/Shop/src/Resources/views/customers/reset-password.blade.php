@@ -22,7 +22,7 @@
     </x-slot>
 
     <div class="container mt-20 max-1180:px-5 max-md:mt-12">
-        {!! view_render_event('bagisto.shop.customers.reset_password.logo.before') !!}
+        {!! view_render_event('shop.customers.reset_password.logo.before') !!}
         
         <!-- Company Logo -->
         <div class="flex items-center gap-x-14 max-[1180px]:gap-x-9">
@@ -40,7 +40,7 @@
             </a>
         </div>
 
-        {!! view_render_event('bagisto.shop.customers.reset_password.logo.after') !!}
+        {!! view_render_event('shop.customers.reset_password.logo.after') !!}
 
         <!-- Form Container -->
         <div class="m-auto w-full max-w-[870px] rounded-xl border border-zinc-200 p-16 px-[90px] max-md:px-8 max-md:py-8 max-sm:border-none max-sm:p-0">
@@ -48,7 +48,7 @@
                 @lang('shop::app.customers.reset-password.title')
             </h1>
 
-            {!! view_render_event('bagisto.shop.customers.reset_password.before') !!}
+            {!! view_render_event('shop.customers.reset_password.before') !!}
 
             <div class="mt-14 rounded max-sm:mt-8">
                 <!-- Form Container-->
@@ -59,7 +59,7 @@
                         :value="$token"
                     />
 
-                    {!! view_render_event('bagisto.shop.customers.reset_password_form_controls.before') !!}
+                    {!! view_render_event('shop.customers.reset_password_form_controls.before') !!}
 
                     <!-- Email -->
                     <x-shop::form.control-group>
@@ -126,9 +126,9 @@
                         <x-shop::form.control-group.error control-name="password" />
                     </x-shop::form.control-group>
 
-                    {!! view_render_event('bagisto.shop.customers.reset_password_form_controls.after') !!}
+                    {!! view_render_event('shop.customers.reset_password_form_controls.after') !!}
 
-                    {!! view_render_event('bagisto.shop.customers.reset_password.submit_button.before') !!}
+                    {!! view_render_event('shop.customers.reset_password.submit_button.before') !!}
 
                     <!-- Submit Button -->
                     <div class="mt-8 flex flex-wrap items-center gap-9 max-sm:justify-center max-sm:text-center">
@@ -140,11 +140,11 @@
                         </button>
                     </div>
 
-                    {!! view_render_event('bagisto.shop.customers.reset_password.submit_button.after') !!}
+                    {!! view_render_event('shop.customers.reset_password.submit_button.after') !!}
                 </x-shop::form>
             </div>
 
-            {!! view_render_event('bagisto.shop.customers.reset_password.after') !!}
+            {!! view_render_event('shop.customers.reset_password.after') !!}
 
         </div>
 
